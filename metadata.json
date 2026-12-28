@@ -1,0 +1,6 @@
+{
+  "name": "Woodona Interior",
+  "description": "End-to-end home interior design and execution in Noida Extension, Greater Noida West, and Ghaziabad. Modular kitchens, wardrobes, false ceilings, TV units, and custom mandirs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
